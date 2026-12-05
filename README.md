@@ -1,13 +1,15 @@
 ## Hi there I'm Peter Martin 👋
 ### 3D Artist & Game Art Developer | Aspiring Intern
-<!--
-**nevermore3x-tech/nevermore3x-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 ## Core Skills & Tools
-***3D Modeling & Texturing:** 3Ds Max, Maya, Unreal Engine, Mudbox, Adobe InDesign, Illustrator, Photoshop, Animate.
+***3D Modeling & Texturing:** 
+3Ds Max, Maya, Unreal Engine, Mudbox 
+Adobe: InDesign, Adobe Illustrator, Photoshop, Animate, After Effects
 ***Engines:** Unreal Engine
 
-- * I’m currently learning Zbrush & Unreal Engine Blueprint creation 
+- * Learning/Developing:
+  * Zbrush
+  * Unreal Engine (Blueprint creation) 
 
 ##   Featured 3D Projects
 ###   Project 1: Low-Poly Fantasy Inn and Environment
