@@ -31,7 +31,7 @@ Adobe: InDesign, Adobe Illustrator, Photoshop, Animate, After Effects
 
 ##   Resume & Contact
 * Download my Resume: https://1drv.ms/b/c/101d61faba9755da/IQAFg3uqlXgPSqJ277qq9_aIAVHq0YhPU5TG8HaYF4cOX5k?e=ejJXc5
-* https://petermartin.life/?utm_source=hovercard)
+* https://petermartin.life/?utm_source=hovercard
 * https://github.com/nevermore3x-tech 
 * https://linkedin.com/in/peter-martin-b4b64b325 
 * https://sketchfab.com/Martin333 
