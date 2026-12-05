@@ -10,12 +10,27 @@
 - * I’m currently learning Zbrush & Unreal Engine Blueprint creation 
 
 ##   Featured 3D Projects
-###   Project 1: Low-Poly Fantasy Inn and Enviornment
+###   Project 1: Low-Poly Fantasy Inn and Environment
 * **Tools Used:** 3DS Max, Unreal Engine, Photoshop
 * **Description:** A game-ready, rest/save point model using surrounding terrain features.
-* **[  Click here to interact with the 3D model in your browser!](Your GitHub Pages Link)**
+
+###   Project 2:Fantasy Warhammer
+* **Tools Used:** 3DS Max, Mudbox, Photoshop
+* **Description:** Fantasy metal and wood weapon designed for battle and the smith shop
+
+###   Project 3:Fantasy Mace
+* **Tools Used:** 3DS Max, Mudbox, After Effects, Photoshop
+* **Description:** Fantasy metal and wood weapon designed for battle
+
+###   Project 3:Goblin Loiter and walk Rigging
+* **Tools Used:** Maya, After Effects
+* **Description:** Created animated movement of provided commercial pre-made rig.
+
 
 ##   Resume & Contact
-* [  Download my Resume (PDF)](./assets/Your_Name_Resume.pdf)
-* [  LinkedIn](Your-LinkedIn-URL)
+* [  Download my Resume 
+* https://petermartin.life/?utm_source=hovercard)
+* https://github.com/nevermore3x-tech 
+* https://linkedin.com/in/peter-martin-b4b64b325 
+* https://sketchfab.com/Martin333 
 -->
