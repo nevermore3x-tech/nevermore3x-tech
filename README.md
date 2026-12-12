@@ -5,9 +5,10 @@
 ***3D Modeling & Texturing:** 
 3Ds Max, Maya, Unreal Engine, Mudbox 
 Adobe: InDesign, Adobe Illustrator, Photoshop, Animate, After Effects
+
 ***Engines:** Unreal Engine
 
-- * Learning/Developing:
+**Learning/Developing**
   * Zbrush
   * Unreal Engine (Blueprint creation) 
 
